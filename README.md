@@ -77,19 +77,22 @@
 
 ## 🚀 Featured Projects
 
-### ⚙️ Finsight AI — AI-Powered Personal Finance Platform
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harsh-123-byte/Finsight-AI)
+### ⚙️ Agentra : AI Agent Builder Platform
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harsh-123-byte/Agentra)
 
-> **Stack:** Node.js · Express.js · React.js · MongoDB · Gemini API
+> **Stack:** Next.js, TypeScript, MEN, Gemini LLM, openAI LLM
 
- - Built a MERN-based financial intelligence platform integrating Gemini LLM for automated transaction/document
-understanding and personalized financial insights.
-- Developed document processing workflows for CSV/PDF bank statements, including extraction, duplicate detection,
-validation, and transaction categorization.
-- Implemented AI-assisted anomaly, risk, and opportunity detection with rule-based fallback mechanisms for reliable
-operation during model/API limitations.
-- Integrated Gemini-powered insights with per-user caching and rule-based fallback, and deployed the application using
-Vercel and Render with production-ready API configuration.
+  
+- Architected a multi-tenant AI agent platform using Next.js 16 App Router, TypeScript, React 19, and
+MongoDB Atlas across 12 schemas, enabling atomic many-to-many Memory assignments, Markdown Skills, and
+parallel prompt execution.
+- Engineered a provider-agnostic LLM orchestration layer integrating Google Gemini and OpenAI SDKs with Zod
+JSON validation, 6-second abort timeouts, automatic Flash Lite fallback on 503 spikes, and step-level execution
+telemetry.
+- Integrated Google OAuth 2.0 and Gmail API v1 tools with dynamic scope introspection, cached inbox fallback,
+tool-call auditing, AI triage, and a batched Job Auto-Apply pipeline triggered via sync and Vercel Cron.
+- Built an interactive Agent Playground with multi-turn Conversation persistence (16-turn context window), Markdown
+rendering, real-time step and token telemetry, and bom1 regional Vercel deployment co-located with MongoDB Atlas.
 
 ---
 
@@ -112,14 +115,21 @@ performance.
 
 ---
 
-### 💬 Vehicle Info — A Vehicle Information App for Admin as well as User
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harsh-123-byte/Vehicle-Info-App.git)
+### 💬 CampusOps : AI Powered Campus Workflow Application 
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harsh-123-byte/CampusOps)
 
-> **Stack:** Kotlin · XML · Firebase 
+> **Stack:** Next.js, TypeScript, MongoDB, Gemini AI
+ 
 
-- ⚡ Developed a modern Android application using Kotlin and XML to retrieve detailed vehicle information through vehicle registration numbers.
-- 🧠 Integrated Firebase Realtime Database for real-time storage and retrieval of vehicle records.
-- 📱 Implemented admin-controlled data access, ensuring users can retrieve information only for vehicles registered in the database by the admin.
+ 
+- Architected and deployed a full-stack campus workflow automation platform using Next.js (App Router), TypeScript,
+and MongoDB Atlas, replacing manual institutional paperwork with dynamic multi-tier approval pipelines.
+- Integrated Google Gemini AI for automated document analysis and pre-screening, parsing uploaded attachments to
+auto-extract credentials and flag missing prerequisites, reducing review bottlenecks by up to 80%.
+- Engineered robust security and compliance controls, implementing Role-Based Access Control (RBAC) via
+HTTP-only JWTs, bcrypt credential hashing, and an immutable audit log system recording all state transitions.
+- Built real-time notification and interactive analytical dashboards featuring visual approval timelines, automated status
+triggers, and Recharts metric visualizations to track SLA compliance.
 
 ---
 
